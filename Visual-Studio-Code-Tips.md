@@ -36,7 +36,7 @@
 
 You can also customize the short cut buy editing 'File/Preference/Keyboard Shortcuts', more convenient, you can edit 'Keybindings.json'.
 
-`
+'''
 [
     {"key":"ctrl+1", "command": "workbench.action.openEditorAtIndex1"}
     {"key":"ctrl+2", "command": "workbench.action.openEditorAtIndex2"}
@@ -45,7 +45,7 @@ You can also customize the short cut buy editing 'File/Preference/Keyboard Short
     {"key":"ctrl+5", "command": "workbench.action.openEditorAtIndex5"}
     {"key":"ctrl+6", "command": "workbench.action.openEditorAtIndex6"}
 ]
-`
+'''
 
 ## Extentions
 * sort:installs - sort by installs
