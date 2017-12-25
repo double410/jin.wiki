@@ -1,5 +1,3 @@
-# Visual Studio Code Tips
-
 ## Keyboard Short Cut (Windows)
 Short cut| Function
 ---------|---------
