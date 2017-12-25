@@ -1,36 +1,32 @@
 # Visual Studio Code Tips
 
 ## Keyboard Short Cut (Windows)
-* Ctrl+N (New File)
-* Ctrl+F (Find)
-* Ctrl+` (Terminal)
-* Ctrl+W (Close current tab)
-* Ctrl+P (Go to file)
-    * '...' go to file
-    * '>' show run command
-* Ctrl+T (Go to symbol in the workspace)
-* Ctrl+F2 or Ctrl+Shift+L (Change all occurences)
-* Ctrl+/ (comment)
-* Ctrl+Space (Invoke IntelliSense)
-* Ctrl+click (Go to the definition)
-* Ctrl+Shift+G (Open version control)
-* Ctrl+Shift+P or F1 (Command Palette...)
-* Ctrl+Shift+[ (Fold the code)
-* Ctrl+Shift+] (Unfold the code)
-* Ctrl+Shift+K (Delete line)
-* Ctrl+K Ctrl+0 (Fold all sections)
-* Ctrl+K Ctrl+J (Unfold all sections)
-* Ctrl+K Z (Toggle Zen Mode)
 
-
-* Alt+Z (Word Wrap)
-* Alt+number (Switch to tab n)
-* Alt+Arrow up(Switch the line to up)
-* Alt+click (Add cursor)
-
-* Shift+Alt+F (Format)
-* Shift+Alt+arrow down (copy the line to below))
-* Ctrl+Shift+Alt+DownArrow or Alt+Shift+click (Box selection)
+ Ctrl+`  | (Terminal)
+ Ctrl+W  | (Close current tab)
+ Ctrl+P  | (Go to file)
+ '...'   |go to file
+ '>'     |show run command
+ Ctrl+T | (Go to symbol in the workspace)
+ Ctrl+F2 or Ctrl+Shift+L | (Change all occurences)
+ Ctrl+/ | (comment)
+ Ctrl+Space | (Invoke IntelliSense)
+ Ctrl+click | (Go to the definition)
+ Ctrl+Shift+G | (Open version control)
+ Ctrl+Shift+P or F1|  (Command Palette...)
+ Ctrl+Shift+[|  (Fold the code)
+ Ctrl+Shift+] | (Unfold the code)
+ Ctrl+Shift+K | (Delete line)
+ Ctrl+K Ctrl+0|  (Fold all sections)
+ Ctrl+K Ctrl+J | (Unfold all sections)
+ Ctrl+K Z | (Toggle Zen Mode)
+ Alt+Z |(Word Wrap)
+ Alt+number| (Switch to tab n)
+ Alt+Arrow up|(Switch the line to up)
+ Alt+click |(Add cursor)
+ Shift+Alt+F| (Format)
+ Shift+Alt+arrow down| (copy the line to below))
+Ctrl+Shift+Alt+DownArrow or Alt+Shift+click| (Box selection)
 
 ## Edit Key bindings
 
