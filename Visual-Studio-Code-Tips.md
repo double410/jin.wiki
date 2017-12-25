@@ -67,7 +67,7 @@ You can also customize the short cut buy editing 'File/Preference/Keyboard Short
 Open 'File/Preference/User snippets', select a language you want to define
 E.g: javascript.json
 
-`
+>`
     "Print to console": {
         "prefix": "log",
         "body": [
@@ -76,7 +76,7 @@ E.g: javascript.json
         ],
         "description": "Log output to console"
     }
-`
+>`
 
 You can also find predefined snippets from [vscode snippets](https://marketplace.visualstudio.com/search?target=vscode&category=Snippets&sortBy=Downloads):
 * [JavaScript (E6) code snippets](https://marketplace.visualstudio.com/items?itemName=xabikos.JavaScriptSnippets)
