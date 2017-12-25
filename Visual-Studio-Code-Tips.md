@@ -1,7 +1,10 @@
 # Visual Studio Code Tips
 
 ## Keyboard Short Cut (Windows)
-
+Short cut| Function
+---------|---------
+ Ctrl+N  | (New File)
+ Ctrl+F  | (Find)
  Ctrl+`  | (Terminal)
  Ctrl+W  | (Close current tab)
  Ctrl+P  | (Go to file)
